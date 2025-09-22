@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BEJAMAS_ - Photography Stock</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <h1 class="logo">BEJAMAS_</h1>
+                <div class="cart-container">
+                <div class="cart-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M3 3H5L5.4 5M7 13H17L21 5H5.4M7 13L5.4 5M7 13L4.7 15.3C4.3 15.7 4.6 16.5 5.1 16.5H17M17 13V17C17 17.6 17.4 18 18 18C18.6 18 19 17.6 19 17V13M9 19.5C9.8 19.5 10.5 20.2 10.5 21S9.8 22.5 9 22.5 7.5 21.8 7.5 21 8.2 19.5 9 19.5ZM20 19.5C20.8 19.5 21.5 20.2 21.5 21S20.8 22.5 20 22.5 18.5 21.8 18.5 21 19.2 19.5 20 19.5Z" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                        <span class="cart-count">1</span>
+                    </div>
+                    <!-- Cart Dropdown -->
+                    <div class="cart-dropdown" id="cartDropdown">
+                        <div class="cart-content">
+                            <div class="cart-item">
+                                <div class="cart-item-info">
+                                    <h3 class="cart-item-name">Samurai King Resting</h3>
+                                    <div class="cart-item-price">$10000.00</div>
+                                </div>
+                                <div class="cart-item-image">
+                                    <img src="Assets/images/HeroPup.png" alt="Samurai King Resting" class="cart-product-image">
+                                </div>
+                            </div>
+                            <div class="cart-separator"></div>
+                            <div class="cart-actions">
+                                <button class="cart-clear-btn" id="cartClearBtn">CLEAR</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Product Section -->
+    <section class="main-product">
+        <div class="container">
+            <div class="product-header">
+                <h2 class="product-title">Samurai King Resting</h2>
+                <button class="add-to-cart-btn desktop-only">ADD TO CART</button>
+            </div>
+            
+            <div class="product-content">
+                <div class="product-image-container">
+                    <img src="Assets/images/HeroPup.png" alt="Samurai King Resting" class="main-image">
+                    <div class="photo-of-day-label">Photo of the day</div>
+                    <button class="add-to-cart-btn mobile-only">ADD TO CART</button>
+                </div>
+                
+                <div class="product-details">
+                    <div class="product-details-content">
+                        <div class="left-column">
+                            <h3 class="about-title">About the Samurai King Resting</h3>
+                            <div class="category">Pets</div>
+                            <div class="description">
+                                <p>So how did the classical Latin become so incoherent? According to McClintock, a 15th century typesetter likely scrambled part of Cicero's De Finibus in order to provide placeholder 
+                                text to mockup various fonts for a type specimen book.So how did the classical Latin become so incoherent? According to McClintock, a 15th century typesetter likely scrambled part of Cicero's De Finibus in order to provide placeholder 
+                                <br>
+                                <br/> 
+                                text to mockup various fonts for a type specimen book.So how did the classical Latin become so incoherent? According to McClintock.</p>
+                            </div>
+                        </div>
+
+                        <div class="right-column">
+                            <h4 class="people-also-buy-title">People also buy</h4>
+                            <div class="details-section">
+                            <div class="people-also-buy">
+                                <div class="related-images">
+                                    <img src="Assets/images/Rectangle 10.png" alt="Yellow building" class="related-img">
+                                    <img src="Assets/images/Rectangle 10.1.png" alt="Green plants" class="related-img">
+                                    <img src="Assets/images/Rectangle 10.2.png" alt="Egg balloon" class="related-img">
+                                </div>
+                            </div>
+                            
+                            <div class="details-section-2">
+                                <h5>Details</h5>
+                                <p>Size: 1020 x 1020 pixel</p>
+                                <p>Size: 15 mb</p>
+                            </div>
+                        </div>
+                        
+                        
+                    </div>
+                   
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Photography Section -->
+    <section class="photography-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-bold">Photography</span>
+                    <span class="title-light">/ Premium Photos</span>
+                </h2>
+                <div class="header-controls">
+                    <button class="mobile-filter-btn" id="mobileFilterBtn">
+                        <img src="Assets/icons/FilterToggle.png" alt="Filter" width="24" height="24">
+                    </button>
+                    <div class="sort-dropdown">
+                        <select id="sortSelect">
+                            <option value="price">Price</option>
+                            <option value="name">Name</option>
+                            <option value="category">Category</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="content-layout">
+                <!-- Filters Sidebar -->
+                <aside class="filters-sidebar">
+                    <div class="filter-group">
+                        <h3>Category</h3>
+                        <div class="checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="category" value="people">
+                                <span class="checkmark"></span>
+                                People
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="category" value="premium">
+                                <span class="checkmark"></span>
+                                Premium
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="category" value="pets" checked>
+                                <span class="checkmark"></span>
+                                Pets
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="category" value="food" checked>
+                                <span class="checkmark"></span>
+                                Food
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="category" value="landmarks" checked>
+                                <span class="checkmark"></span>
+                                Landmarks
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="category" value="cities">
+                                <span class="checkmark"></span>
+                                Cities
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="category" value="nature">
+                                <span class="checkmark"></span>
+                                Nature
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <div class="filter-group">
+                        <h3>Price range</h3>
+                        <div class="checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="price" value="under20">
+                                <span class="checkmark"></span>
+                                Lower than $20
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="price" value="20-100">
+                                <span class="checkmark"></span>
+                                $20 - $100
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="price" value="100-200">
+                                <span class="checkmark"></span>
+                                $100 - $200
+                            </label>
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="price" value="over200">
+                                <span class="checkmark"></span>
+                                More than $200
+                            </label>
+                        </div>
+                    </div>
+                </aside>
+                
+                <!-- Products Grid -->
+                <main class="products-grid">
+                    <div class="product-card">
+                        <div class="best-seller-label">Best Seller</div>
+                        <img src="Assets/images/img 1.png" alt="Red Bench" class="product-image">
+                        <div class="product-info">
+                            <div class="product-cart-text">ADD TO CART</div>
+                        </div>
+                        <div class="product-details">
+                            <div class="product-category">People</div>
+                            <h3 class="product-name">Red Bench</h3>
+                            <div class="product-price">$3.89</div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <img src="Assets/images/img 2.png" alt="Egg Balloon" class="product-image">
+                        <div class="product-info">
+                            <div class="product-cart-text">ADD TO CART</div>
+                        </div>
+                        <div class="product-details">
+                            <div class="product-category">Food</div>
+                            <h3 class="product-name">Egg Balloon</h3>
+                            <div class="product-price">$93.89</div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <img src="Assets/images/img 2.png" alt="Egg Balloon" class="product-image">
+                        <div class="product-info">
+                            <div class="product-cart-text">ADD TO CART</div>
+                        </div>
+                        <div class="product-details">
+                            <div class="product-category">Food</div>
+                            <h3 class="product-name">Egg Balloon</h3>
+                            <div class="product-price">$93.89</div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <img src="Assets/images/img 3.png" alt="Man" class="product-image">
+                        <div class="product-info">
+                            <div class="product-cart-text">ADD TO CART</div>
+                        </div>
+                        <div class="product-details">
+                            <div class="product-category">People</div>
+                            <h3 class="product-name">Man</h3>
+                            <div class="product-price">$100.00</div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <img src="Assets/images/img 4.png" alt="Architecture" class="product-image">
+                        <div class="product-info">
+                            <div class="product-cart-text">ADD TO CART</div>
+                        </div>
+                        <div class="product-details">
+                            <div class="product-category">Landmarks</div>
+                            <h3 class="product-name">Architecture</h3>
+                            <div class="product-price">$101.00</div>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <img src="Assets/images/img 4.png" alt="Architecture" class="product-image">
+                        <div class="product-info">
+                            <div class="product-cart-text">ADD TO CART</div>
+                        </div>
+                        <div class="product-details">
+                            <div class="product-category">Landmarks</div>
+                            <h3 class="product-name">Architecture</h3>
+                            <div class="product-price">$101.00</div>
+                        </div>
+                    </div>
+                </main>
+            </div>
+            
+            <!-- Pagination -->
+            <div class="pagination">
+                <button class="page-btn">&lt;</button>
+                <button class="page-btn">1</button>
+                <button class="page-btn active">2</button>
+                <button class="page-btn">3</button>
+                <button class="page-btn">4</button>
+                <button class="page-btn">&gt;</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mobile Filter Modal -->
+    <div class="mobile-filter-overlay" id="mobileFilterOverlay">
+        <div class="mobile-filter-modal">
+            <div class="mobile-filter-header">
+                <h3 class="mobile-filter-title">Filter</h3>
+                <button class="mobile-filter-close" id="mobileFilterClose">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M18 6L6 18M6 6L18 18" stroke="black" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+            </div>
+            
+            <div class="mobile-filter-content">
+                <div class="filter-group">
+                    <h4>Category</h4>
+                    <div class="checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="category" value="people">
+                            <span class="checkmark"></span>
+                            People
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="category" value="premium">
+                            <span class="checkmark"></span>
+                            Premium
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="category" value="pets" checked>
+                            <span class="checkmark"></span>
+                            Pets
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="category" value="food" checked>
+                            <span class="checkmark"></span>
+                            Food
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="category" value="landmarks" checked>
+                            <span class="checkmark"></span>
+                            Landmarks
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="category" value="cities">
+                            <span class="checkmark"></span>
+                            Cities
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="category" value="nature">
+                            <span class="checkmark"></span>
+                            Nature
+                        </label>
+                    </div>
+                </div>
+                
+                <div class="filter-group">
+                    <h4>Price range</h4>
+                    <div class="checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="price" value="under20">
+                            <span class="checkmark"></span>
+                            Lower than $20
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="price" value="20-100">
+                            <span class="checkmark"></span>
+                            $20 - $100
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="price" value="100-200">
+                            <span class="checkmark"></span>
+                            $100 - $200
+                        </label>
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="price" value="over200">
+                            <span class="checkmark"></span>
+                            More than $200
+                        </label>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mobile-filter-actions">
+                <button class="clear-btn" id="clearFilters">CLEAR</button>
+                <button class="save-btn" id="saveFilters">SAVE</button>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="app.js"></script>
+</body>
+</html>
